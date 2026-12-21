@@ -66,8 +66,8 @@ collapsible_match = "allow"
 default_trait_access = "allow"
 
 [dependencies]
-avt = "0.18"
-ansi-to-tui = "8.0.1"
+avt = "0.21"
+ansi-to-tui = "9.0.0"
 assert_enum_variants = "0.1.2"
 clap = { version = "4.6.1" , optional = true, features = ["cargo", "derive", "unstable-markdown"] }
 clap_complete = { version = "4.6.5", optional = true }
@@ -89,10 +89,10 @@ kanal = "0.1.1"
 log = "0.4.31"
 memchr = "2.8.1"
 mimalloc = { version = "0.1.48", features = ["v3"] }
-nix = { version = "0.31.3", features = ["fs", "poll", "signal"] }
+nix = { version = "0.32.0", features = ["fs", "poll", "signal"] }
 portable-pty = "0.9.0"
 ratatui = "0.30.0"
-ratatui-image = { version = "11.0.4", features = ["crossterm"], default-features = false, optional = true }
+ratatui-image = { version = "12.0.0", features = ["crossterm"], default-features = false, optional = true }
 regex = "1.12.3"
 roff = "1.1.1"
 ron = { version = "0.12.1", optional = true }
@@ -113,7 +113,7 @@ criterion = { version = "0.8.2", features = ["async_tokio"] }
 gnuplot = "0.0.46"
 insta = "1.47"
 rand = "0.10.0"
-serde_json = { version = "=1.0.154" }
+serde_json = { version = "=1.0.157" }
 serial_test = "=3.5.0"
 
 [[bench]]
